@@ -1,0 +1,24 @@
+<html>
+    <head><title>Kayo Nascimento Almeida</title>
+        
+        <link rel="stylesheet" href="caminho-do-arquivo.css">
+    </head>
+    <!--Aplicação de css: Interno-->
+<style>
+.destaque { color:rgb(33, 112, 230); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+</style>
+    <!--Aplicacão de css: Inline-->
+    <h1><p style="color: rgb(202, 122, 255); font-family: Georgia, 'Times New Roman', Times, serif;">Hello World!</p></h1>
+    
+    <br><em><p style="font-size: medium;" class="destaque">"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</em></p>
+
+<br><h1><strong>Links</strong></h1>
+<p><a href="https://youtu.be.com.br">Youtube</p></a>
+&puncsp;
+&puncsp;
+<p><a href="https://open.spotify.com/">Spotify</p></a>
+&puncsp;
+&puncsp;
+<p><a href="https://www.instagram.com/">instagram</p></a>
+</html>
